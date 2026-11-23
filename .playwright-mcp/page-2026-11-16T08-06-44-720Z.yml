@@ -1,0 +1,19 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - navigation [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link [ref=f1e5] [cursor=pointer]:
+          - /url: /
+          - img "Infix" [ref=f1e6]
+        - heading "NHS Lothian QA" [level=2] [ref=f1e7]
+    - generic [ref=f1e10]:
+      - button "User menu" [ref=f1e13] [cursor=pointer]: DA
+      - alert [ref=f1e14]:
+        - generic [ref=f1e15]: Unable to load the dashboard.
+  - generic [ref=f1e18]:
+    - alert [ref=f1e20]:
+      - img "close-circle" [ref=f1e21]
+      - generic [ref=f1e24]: Server Error
+      - generic [ref=f1e25]: An internal server error occurred. Please try again later.
+    - generic "Close" [ref=f1e26] [cursor=pointer]:
+      - img "close" [ref=f1e27]

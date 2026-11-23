@@ -1,0 +1,115 @@
+{
+  "product": {
+    "name": "Infix",
+    "defaultInstance": "qa"
+  },
+  "instances": [
+    {
+      "name": "qa",
+      "baseUrlEnv": "QA_URL",
+      "writable": true,
+      "cloneOf": null,
+      "roles": ["scheduler", "admin"]
+    }
+  ],
+  "roles": [
+    {
+      "name": "scheduler",
+      "emailEnv": "<INSTANCE>_SCHEDULER_EMAIL",
+      "passwordEnv": "<INSTANCE>_SCHEDULER_PASSWORD"
+    },
+    {
+      "name": "admin",
+      "emailEnv": "<INSTANCE>_ADMIN_EMAIL",
+      "passwordEnv": "<INSTANCE>_ADMIN_PASSWORD"
+    }
+  ],
+  "protected": {
+    "accounts": ["scheduler", "admin"],
+    "notes": "Both shared test accounts: never change their profile, roles, permissions or the data they own. Tests touch only records they created themselves."
+  },
+  "features": [
+    {
+      "folder": "login",
+      "instances": ["all"],
+      "changesData": false
+    },
+    {
+      "folder": "dashboard",
+      "instances": ["all"],
+      "changesData": false
+    },
+    {
+      "folder": "operation-lists",
+      "instances": ["qa"],
+      "changesData": true
+    }
+  ],
+  "tracker": {
+    "type": "jira",
+    "site": "chirani-bhagya.atlassian.net",
+    "cloudId": "b3628c20-5a55-4522-8bf0-7a68c194d261",
+    "projectKey": "KAN",
+    "storyIssueType": "Story",
+    "bugIssueType": "Bug",
+    "summaryFormat": "[{Area}] {what broke}",
+    "labels": {
+      "always": ["qa-harness"],
+      "release": "none",
+      "never": []
+    },
+    "customFields": [],
+    "links": {
+      "failsAcceptanceCriterion": "Blocks",
+      "related": "Relates"
+    },
+    "statuses": {
+      "inProgress": "In Progress",
+      "passed": "Done",
+      "failed": "In Progress",
+      "retestFailed": null,
+      "neverPropose": ["Done", "In Review", "To Do"]
+    },
+    "closedStatusWords": ["Done", "Closed", "Resolved", "Rejected", "Cancelled", "Duplicate", "Invalid", "Won't Do", "Won't Fix"]
+  },
+  "modules": {
+    "core": ["framework", "agents", "orchestrator"],
+    "enabled": [
+      "run-summary",
+      "defect-promotion",
+      "history-check",
+      "data-cleanup",
+      "runner",
+      "regression-report",
+      "regression-defects",
+      "readiness-check",
+      "traceability",
+      "retest",
+      "harness-self-tests"
+    ],
+    "disabled": {
+      "gates": "D29: Level 1",
+      "isolation-guard": "D29: Level 1",
+      "instance-lock": "D07: one tester, one instance",
+      "tracker-status": "D27: tester moves statuses; KAN has no QA statuses",
+      "healer-eval": "D39: not yet; nothing is filed automatically"
+    }
+  },
+  "pipeline": {
+    "flows": ["story", "feature", "heal", "retest", "release"],
+    "level": 1,
+    "runsDir": ".qa-runs",
+    "defaultTracker": "never",
+    "defaultRegression": true,
+    "minConfirmations": 2,
+    "maxBlockingQuestions": 3,
+    "promoteRepeat": 3
+  },
+  "paths": {
+    "seedPublic": "tests/seed.spec.ts",
+    "seedAuth": "tests/seed-auth.spec.ts",
+    "plans": "specs",
+    "qaReports": "qa-reports",
+    "output": "out"
+  }
+}

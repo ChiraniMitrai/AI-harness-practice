@@ -1,0 +1,575 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - navigation [ref=f8e3]:
+      - generic [ref=f8e4]:
+        - link [ref=f8e5] [cursor=pointer]:
+          - /url: /
+          - img "Infix" [ref=f8e6]
+        - heading "NHS Lothian QA" [level=2] [ref=f8e7]
+    - generic [ref=f8e11]:
+      - generic [ref=f8e13]:
+        - button "Show CHI search" [ref=f8e16] [cursor=pointer]: 
+        - button "User menu" [ref=f8e17] [cursor=pointer]: DF
+      - generic [ref=f8e18]:
+        - generic [ref=f8e19]:
+          - heading "Speciality" [level=2] [ref=f8e21]
+          - generic [ref=f8e22]:
+            - generic [ref=f8e23]: "Select Priority:"
+            - button "Select priority" [ref=f8e25] [cursor=pointer]: All
+        - generic [ref=f8e26]:
+          - generic [ref=f8e29]:
+            - heading [level=2] [ref=f8e32]:
+              - img "speciality icon" [ref=f8e33]
+              - text: ÀNeurçosurgeonß
+            - generic [ref=f8e35]:
+              - generic [ref=f8e36]: All
+              - generic [ref=f8e39]:
+                - generic [ref=f8e894]: "0"
+                - generic [ref=f8e42]: patients/0
+                - generic [ref=f8e45]: session worth
+            - generic [ref=f8e47]:
+              - generic [ref=f8e48]:
+                - generic [ref=f8e49]: ≤12
+                - text: "0"
+              - generic [ref=f8e52]:
+                - generic [ref=f8e53]: 13-52
+                - text: "0"
+              - generic [ref=f8e56]:
+                - generic [ref=f8e57]: 53-78
+                - text: "0"
+              - generic [ref=f8e60]:
+                - generic [ref=f8e61]: 79-104
+                - text: "0"
+              - generic [ref=f8e64]:
+                - generic [ref=f8e65]: ">104"
+                - text: "0"
+            - generic [ref=f8e68]:
+              - button "Operation lists" [ref=f8e70] [cursor=pointer]
+              - link "Waiting list" [ref=f8e73] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=2266
+              - link "Surgeons" [ref=f8e76] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=2266
+          - generic [ref=f8e80]:
+            - heading [level=2] [ref=f8e83]:
+              - img "speciality icon" [ref=f8e84]
+              - text: ÀNeurosurgeonß
+            - generic [ref=f8e86]:
+              - generic [ref=f8e87]: All
+              - generic [ref=f8e90]:
+                - generic [ref=f8e895]: "0"
+                - generic [ref=f8e93]: patients/0
+                - generic [ref=f8e96]: session worth
+            - generic [ref=f8e98]:
+              - generic [ref=f8e99]:
+                - generic [ref=f8e100]: ≤12
+                - text: "0"
+              - generic [ref=f8e103]:
+                - generic [ref=f8e104]: 13-52
+                - text: "0"
+              - generic [ref=f8e107]:
+                - generic [ref=f8e108]: 53-78
+                - text: "0"
+              - generic [ref=f8e111]:
+                - generic [ref=f8e112]: 79-104
+                - text: "0"
+              - generic [ref=f8e115]:
+                - generic [ref=f8e116]: ">104"
+                - text: "0"
+            - generic [ref=f8e119]:
+              - button "Operation lists" [ref=f8e121] [cursor=pointer]
+              - link "Waiting list" [ref=f8e124] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=2265
+              - link "Surgeons" [ref=f8e127] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=2265
+          - generic [ref=f8e131]:
+            - heading [level=2] [ref=f8e134]:
+              - img "speciality icon" [ref=f8e135]
+              - text: Audiologist
+            - generic [ref=f8e137]:
+              - generic [ref=f8e138]: All
+              - generic [ref=f8e141]:
+                - generic [ref=f8e896]: 3,162
+                - generic [ref=f8e144]: patients/2,644
+                - generic [ref=f8e147]: sessions worth
+            - generic [ref=f8e149]:
+              - generic [ref=f8e150]:
+                - generic [ref=f8e151]: ≤12
+                - text: 1,637
+              - generic [ref=f8e154]:
+                - generic [ref=f8e155]: 13-52
+                - text: 1,505
+              - generic [ref=f8e158]:
+                - generic [ref=f8e159]: 53-78
+                - text: "12"
+              - generic [ref=f8e162]:
+                - generic [ref=f8e163]: 79-104
+                - text: "2"
+              - generic [ref=f8e166]:
+                - generic [ref=f8e167]: ">104"
+                - text: "6"
+            - generic [ref=f8e170]:
+              - button "Operation lists" [ref=f8e172] [cursor=pointer]
+              - link "Waiting list" [ref=f8e175] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=62
+              - link "Surgeons" [ref=f8e178] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=62
+          - generic [ref=f8e182]:
+            - heading [level=2] [ref=f8e185]:
+              - img "speciality icon" [ref=f8e186]
+              - text: Breast
+            - generic [ref=f8e188]:
+              - generic [ref=f8e189]: All
+              - generic [ref=f8e192]:
+                - generic [ref=f8e897]: "5"
+                - generic [ref=f8e195]: patients/4
+                - generic [ref=f8e198]: sessions worth
+            - generic [ref=f8e200]:
+              - generic [ref=f8e201]:
+                - generic [ref=f8e202]: ≤12
+                - text: "5"
+              - generic [ref=f8e205]:
+                - generic [ref=f8e206]: 13-52
+                - text: "0"
+              - generic [ref=f8e209]:
+                - generic [ref=f8e210]: 53-78
+                - text: "0"
+              - generic [ref=f8e213]:
+                - generic [ref=f8e214]: 79-104
+                - text: "0"
+              - generic [ref=f8e217]:
+                - generic [ref=f8e218]: ">104"
+                - text: "0"
+            - generic [ref=f8e221]:
+              - button "Operation lists" [ref=f8e223] [cursor=pointer]
+              - link "Waiting list" [ref=f8e226] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=5
+              - link "Surgeons" [ref=f8e229] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=5
+          - generic [ref=f8e233]:
+            - heading [level=2] [ref=f8e236]:
+              - img "speciality icon" [ref=f8e237]
+              - text: Cardiologist
+            - generic [ref=f8e239]:
+              - generic [ref=f8e240]: All
+              - generic [ref=f8e243]:
+                - generic [ref=f8e898]: "32"
+                - generic [ref=f8e246]: patients/22
+                - generic [ref=f8e249]: sessions worth
+            - generic [ref=f8e251]:
+              - generic [ref=f8e252]:
+                - generic [ref=f8e253]: ≤12
+                - text: "32"
+              - generic [ref=f8e256]:
+                - generic [ref=f8e257]: 13-52
+                - text: "0"
+              - generic [ref=f8e260]:
+                - generic [ref=f8e261]: 53-78
+                - text: "0"
+              - generic [ref=f8e264]:
+                - generic [ref=f8e265]: 79-104
+                - text: "0"
+              - generic [ref=f8e268]:
+                - generic [ref=f8e269]: ">104"
+                - text: "0"
+            - generic [ref=f8e272]:
+              - button "Operation lists" [ref=f8e274] [cursor=pointer]
+              - link "Waiting list" [ref=f8e277] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=46
+              - link "Surgeons" [ref=f8e280] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=46
+          - generic [ref=f8e284]:
+            - heading [level=2] [ref=f8e287]:
+              - img "speciality icon" [ref=f8e288]
+              - text: Cardiology
+            - generic [ref=f8e290]:
+              - generic [ref=f8e291]: All
+              - generic [ref=f8e294]:
+                - generic [ref=f8e899]: "1"
+                - generic [ref=f8e297]: patients/1
+                - generic [ref=f8e300]: session worth
+            - generic [ref=f8e302]:
+              - generic [ref=f8e303]:
+                - generic [ref=f8e304]: ≤12
+                - text: "1"
+              - generic [ref=f8e307]:
+                - generic [ref=f8e308]: 13-52
+                - text: "0"
+              - generic [ref=f8e311]:
+                - generic [ref=f8e312]: 53-78
+                - text: "0"
+              - generic [ref=f8e315]:
+                - generic [ref=f8e316]: 79-104
+                - text: "0"
+              - generic [ref=f8e319]:
+                - generic [ref=f8e320]: ">104"
+                - text: "0"
+            - generic [ref=f8e323]:
+              - button "Operation lists" [ref=f8e325] [cursor=pointer]
+              - link "Waiting list" [ref=f8e328] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=82
+              - link "Surgeons" [ref=f8e331] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=82
+          - generic [ref=f8e335]:
+            - heading [level=2] [ref=f8e338]:
+              - img "speciality icon" [ref=f8e339]
+              - text: General Surgery
+            - generic [ref=f8e341]:
+              - generic [ref=f8e342]: All
+              - generic [ref=f8e345]:
+                - generic [ref=f8e900]: "32"
+                - generic [ref=f8e348]: patients/13
+                - generic [ref=f8e351]: sessions worth
+            - generic [ref=f8e353]:
+              - generic [ref=f8e354]:
+                - generic [ref=f8e355]: ≤12
+                - text: "20"
+              - generic [ref=f8e358]:
+                - generic [ref=f8e359]: 13-52
+                - text: "12"
+              - generic [ref=f8e362]:
+                - generic [ref=f8e363]: 53-78
+                - text: "0"
+              - generic [ref=f8e366]:
+                - generic [ref=f8e367]: 79-104
+                - text: "0"
+              - generic [ref=f8e370]:
+                - generic [ref=f8e371]: ">104"
+                - text: "0"
+            - generic [ref=f8e374]:
+              - button "Operation lists" [ref=f8e376] [cursor=pointer]
+              - link "Waiting list" [ref=f8e379] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=1
+              - link "Surgeons" [ref=f8e382] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=1
+          - generic [ref=f8e386]:
+            - heading [level=2] [ref=f8e389]:
+              - img "speciality icon" [ref=f8e390]
+              - text: General Surgery
+            - generic [ref=f8e392]:
+              - generic [ref=f8e393]: All
+              - generic [ref=f8e396]:
+                - generic [ref=f8e901]: "22"
+                - generic [ref=f8e399]: patients/16
+                - generic [ref=f8e402]: sessions worth
+            - generic [ref=f8e404]:
+              - generic [ref=f8e405]:
+                - generic [ref=f8e406]: ≤12
+                - text: "22"
+              - generic [ref=f8e409]:
+                - generic [ref=f8e410]: 13-52
+                - text: "0"
+              - generic [ref=f8e413]:
+                - generic [ref=f8e414]: 53-78
+                - text: "0"
+              - generic [ref=f8e417]:
+                - generic [ref=f8e418]: 79-104
+                - text: "0"
+              - generic [ref=f8e421]:
+                - generic [ref=f8e422]: ">104"
+                - text: "0"
+            - generic [ref=f8e425]:
+              - button "Operation lists" [ref=f8e427] [cursor=pointer]
+              - link "Waiting list" [ref=f8e430] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=68
+              - link "Surgeons" [ref=f8e433] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=68
+          - generic [ref=f8e437]:
+            - heading [level=2] [ref=f8e440]:
+              - img "speciality icon" [ref=f8e441]
+              - text: Gynaecology
+            - generic [ref=f8e443]:
+              - generic [ref=f8e444]: All
+              - generic [ref=f8e447]:
+                - generic [ref=f8e902]: "9"
+                - generic [ref=f8e450]: patients/2
+                - generic [ref=f8e453]: sessions worth
+            - generic [ref=f8e455]:
+              - generic [ref=f8e456]:
+                - generic [ref=f8e457]: ≤12
+                - text: "9"
+              - generic [ref=f8e460]:
+                - generic [ref=f8e461]: 13-52
+                - text: "0"
+              - generic [ref=f8e464]:
+                - generic [ref=f8e465]: 53-78
+                - text: "0"
+              - generic [ref=f8e468]:
+                - generic [ref=f8e469]: 79-104
+                - text: "0"
+              - generic [ref=f8e472]:
+                - generic [ref=f8e473]: ">104"
+                - text: "0"
+            - generic [ref=f8e476]:
+              - button "Operation lists" [ref=f8e478] [cursor=pointer]
+              - link "Waiting list" [ref=f8e481] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=69
+              - link "Surgeons" [ref=f8e484] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=69
+          - generic [ref=f8e488]:
+            - heading [level=2] [ref=f8e491]:
+              - img "speciality icon" [ref=f8e492]
+              - text: Neurosurgeon
+            - generic [ref=f8e494]:
+              - generic [ref=f8e495]: All
+              - generic [ref=f8e498]:
+                - generic [ref=f8e903]: 1,522
+                - generic [ref=f8e501]: patients/1,308
+                - generic [ref=f8e504]: sessions worth
+            - generic [ref=f8e506]:
+              - generic [ref=f8e507]:
+                - generic [ref=f8e508]: ≤12
+                - text: 1,361
+              - generic [ref=f8e511]:
+                - generic [ref=f8e512]: 13-52
+                - text: "119"
+              - generic [ref=f8e515]:
+                - generic [ref=f8e516]: 53-78
+                - text: "40"
+              - generic [ref=f8e519]:
+                - generic [ref=f8e520]: 79-104
+                - text: "0"
+              - generic [ref=f8e523]:
+                - generic [ref=f8e524]: ">104"
+                - text: "2"
+            - generic [ref=f8e527]:
+              - button "Operation lists" [ref=f8e529] [cursor=pointer]
+              - link "Waiting list" [ref=f8e532] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=76
+              - link "Surgeons" [ref=f8e535] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=76
+          - generic [ref=f8e539]:
+            - heading [level=2] [ref=f8e542]:
+              - img "speciality icon" [ref=f8e543]
+              - text: NewSpecialityneww
+            - generic [ref=f8e545]:
+              - generic [ref=f8e546]: All
+              - generic [ref=f8e549]:
+                - generic [ref=f8e904]: "0"
+                - generic [ref=f8e552]: patients/0
+                - generic [ref=f8e555]: session worth
+            - generic [ref=f8e557]:
+              - generic [ref=f8e558]:
+                - generic [ref=f8e559]: ≤12
+                - text: "0"
+              - generic [ref=f8e562]:
+                - generic [ref=f8e563]: 13-52
+                - text: "0"
+              - generic [ref=f8e566]:
+                - generic [ref=f8e567]: 53-78
+                - text: "0"
+              - generic [ref=f8e570]:
+                - generic [ref=f8e571]: 79-104
+                - text: "0"
+              - generic [ref=f8e574]:
+                - generic [ref=f8e575]: ">104"
+                - text: "0"
+            - generic [ref=f8e578]:
+              - button "Operation lists" [ref=f8e580] [cursor=pointer]
+              - link "Waiting list" [ref=f8e583] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=2269
+              - link "Surgeons" [ref=f8e586] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=2269
+          - generic [ref=f8e590]:
+            - heading [level=2] [ref=f8e593]:
+              - img "speciality icon" [ref=f8e594]
+              - text: Ophthalmology
+            - generic [ref=f8e596]:
+              - generic [ref=f8e597]: All
+              - generic [ref=f8e600]:
+                - generic [ref=f8e905]: "19"
+                - generic [ref=f8e603]: patients/14
+                - generic [ref=f8e606]: sessions worth
+            - generic [ref=f8e608]:
+              - generic [ref=f8e609]:
+                - generic [ref=f8e610]: ≤12
+                - text: "19"
+              - generic [ref=f8e613]:
+                - generic [ref=f8e614]: 13-52
+                - text: "0"
+              - generic [ref=f8e617]:
+                - generic [ref=f8e618]: 53-78
+                - text: "0"
+              - generic [ref=f8e621]:
+                - generic [ref=f8e622]: 79-104
+                - text: "0"
+              - generic [ref=f8e625]:
+                - generic [ref=f8e626]: ">104"
+                - text: "0"
+            - generic [ref=f8e629]:
+              - button "Operation lists" [ref=f8e631] [cursor=pointer]
+              - link "Waiting list" [ref=f8e634] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=77
+              - link "Surgeons" [ref=f8e637] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=77
+          - generic [ref=f8e641]:
+            - heading [level=2] [ref=f8e644]:
+              - img "speciality icon" [ref=f8e645]
+              - text: Speciality,08
+            - generic [ref=f8e647]:
+              - generic [ref=f8e648]: All
+              - generic [ref=f8e651]:
+                - generic [ref=f8e906]: "56"
+                - generic [ref=f8e654]: patients/46
+                - generic [ref=f8e657]: sessions worth
+            - generic [ref=f8e659]:
+              - generic [ref=f8e660]:
+                - generic [ref=f8e661]: ≤12
+                - text: "4"
+              - generic [ref=f8e664]:
+                - generic [ref=f8e665]: 13-52
+                - text: "52"
+              - generic [ref=f8e668]:
+                - generic [ref=f8e669]: 53-78
+                - text: "0"
+              - generic [ref=f8e672]:
+                - generic [ref=f8e673]: 79-104
+                - text: "0"
+              - generic [ref=f8e676]:
+                - generic [ref=f8e677]: ">104"
+                - text: "0"
+            - generic [ref=f8e680]:
+              - button "Operation lists" [ref=f8e682] [cursor=pointer]
+              - link "Waiting list" [ref=f8e685] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=87
+              - link "Surgeons" [ref=f8e688] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=87
+          - generic [ref=f8e692]:
+            - heading [level=2] [ref=f8e695]:
+              - img "speciality icon" [ref=f8e696]
+              - text: Speciality_05
+            - generic [ref=f8e698]:
+              - generic [ref=f8e699]: All
+              - generic [ref=f8e702]:
+                - generic [ref=f8e907]: "10"
+                - generic [ref=f8e705]: patients/4
+                - generic [ref=f8e708]: sessions worth
+            - generic [ref=f8e710]:
+              - generic [ref=f8e711]:
+                - generic [ref=f8e712]: ≤12
+                - text: "10"
+              - generic [ref=f8e715]:
+                - generic [ref=f8e716]: 13-52
+                - text: "0"
+              - generic [ref=f8e719]:
+                - generic [ref=f8e720]: 53-78
+                - text: "0"
+              - generic [ref=f8e723]:
+                - generic [ref=f8e724]: 79-104
+                - text: "0"
+              - generic [ref=f8e727]:
+                - generic [ref=f8e728]: ">104"
+                - text: "0"
+            - generic [ref=f8e731]:
+              - button "Operation lists" [ref=f8e733] [cursor=pointer]
+              - link "Waiting list" [ref=f8e736] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=84
+              - link "Surgeons" [ref=f8e739] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=84
+          - generic [ref=f8e743]:
+            - heading [level=2] [ref=f8e746]:
+              - img "speciality icon" [ref=f8e747]
+              - text: Speciality_07
+            - generic [ref=f8e749]:
+              - generic [ref=f8e750]: All
+              - generic [ref=f8e753]:
+                - generic [ref=f8e908]: "170"
+                - generic [ref=f8e756]: patients/102
+                - generic [ref=f8e759]: sessions worth
+            - generic [ref=f8e761]:
+              - generic [ref=f8e762]:
+                - generic [ref=f8e763]: ≤12
+                - text: "165"
+              - generic [ref=f8e766]:
+                - generic [ref=f8e767]: 13-52
+                - text: "5"
+              - generic [ref=f8e770]:
+                - generic [ref=f8e771]: 53-78
+                - text: "0"
+              - generic [ref=f8e774]:
+                - generic [ref=f8e775]: 79-104
+                - text: "0"
+              - generic [ref=f8e778]:
+                - generic [ref=f8e779]: ">104"
+                - text: "0"
+            - generic [ref=f8e782]:
+              - button "Operation lists" [ref=f8e784] [cursor=pointer]
+              - link "Waiting list" [ref=f8e787] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=86
+              - link "Surgeons" [ref=f8e790] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=86
+          - generic [ref=f8e794]:
+            - heading [level=2] [ref=f8e797]:
+              - img "speciality icon" [ref=f8e798]
+              - text: TestSpecialty12
+            - generic [ref=f8e800]:
+              - generic [ref=f8e801]: All
+              - generic [ref=f8e804]:
+                - generic [ref=f8e909]: "0"
+                - generic [ref=f8e807]: patients/0
+                - generic [ref=f8e810]: session worth
+            - generic [ref=f8e812]:
+              - generic [ref=f8e813]:
+                - generic [ref=f8e814]: ≤12
+                - text: "0"
+              - generic [ref=f8e817]:
+                - generic [ref=f8e818]: 13-52
+                - text: "0"
+              - generic [ref=f8e821]:
+                - generic [ref=f8e822]: 53-78
+                - text: "0"
+              - generic [ref=f8e825]:
+                - generic [ref=f8e826]: 79-104
+                - text: "0"
+              - generic [ref=f8e829]:
+                - generic [ref=f8e830]: ">104"
+                - text: "0"
+            - generic [ref=f8e833]:
+              - button "Operation lists" [ref=f8e835] [cursor=pointer]
+              - link "Waiting list" [ref=f8e838] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=2270
+              - link "Surgeons" [ref=f8e841] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=2270
+          - generic [ref=f8e845]:
+            - heading [level=2] [ref=f8e848]:
+              - img "speciality icon" [ref=f8e849]
+              - text: Urology
+            - generic [ref=f8e851]:
+              - generic [ref=f8e852]: All
+              - generic [ref=f8e855]:
+                - generic [ref=f8e910]: "0"
+                - generic [ref=f8e858]: patients/0
+                - generic [ref=f8e861]: session worth
+            - generic [ref=f8e863]:
+              - generic [ref=f8e864]:
+                - generic [ref=f8e865]: ≤12
+                - text: "0"
+              - generic [ref=f8e868]:
+                - generic [ref=f8e869]: 13-52
+                - text: "0"
+              - generic [ref=f8e872]:
+                - generic [ref=f8e873]: 53-78
+                - text: "0"
+              - generic [ref=f8e876]:
+                - generic [ref=f8e877]: 79-104
+                - text: "0"
+              - generic [ref=f8e880]:
+                - generic [ref=f8e881]: ">104"
+                - text: "0"
+            - generic [ref=f8e884]:
+              - button "Operation lists" [ref=f8e886] [cursor=pointer]
+              - link "Waiting list" [ref=f8e889] [cursor=pointer]:
+                - /url: /Scheduler/Patients/List?specialityId=6
+              - link "Surgeons" [ref=f8e892] [cursor=pointer]:
+                - /url: /Scheduler/Speciality?specialityId=6
+  - generic [ref=f8e911]:
+    - dialog "Choose which Urology site:":
+      - generic [ref=f8e912]:
+        - button "Close" [ref=f8e913] [cursor=pointer]:
+          - generic "Close" [ref=f8e914]:
+            - img "close" [ref=f8e915]
+        - generic [ref=f8e918]: "Choose which Urology site:"
+        - generic [ref=f8e921]:
+          - link "Asha Jaela" [ref=f8e922] [cursor=pointer]:
+            - /url: /Speciality/SpecialityWideCalendar?hospitalId=19&specialityId=6
+          - link "Asha Negambo's" [ref=f8e923] [cursor=pointer]:
+            - /url: /Speciality/SpecialityWideCalendar?hospitalId=46&specialityId=6

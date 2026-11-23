@@ -1,0 +1,17 @@
+node_modules/
+
+# Secrets
+.env
+
+# Playwright auth storage state (signed-in sessions)
+.auth/
+
+# Run output
+out/
+test-results/
+playwright-report/
+blob-report/
+
+# QA harness runs and local reports (may name real accounts)
+.qa-runs/
+qa-reports/

@@ -1,0 +1,157 @@
+{
+  "product": {
+    "name": "Acme Portal",
+    "defaultInstance": "qa"
+  },
+  "instances": [
+    {
+      "name": "qa",
+      "baseUrlEnv": "QA_URL",
+      "writable": true,
+      "cloneOf": null,
+      "roles": [
+        "admin",
+        "viewer"
+      ]
+    },
+    {
+      "name": "client-a",
+      "baseUrlEnv": "CLIENT_A_URL",
+      "writable": false,
+      "cloneOf": null,
+      "roles": [
+        "admin",
+        "viewer"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "name": "admin",
+      "emailEnv": "<INSTANCE>_ADMIN_EMAIL",
+      "passwordEnv": "<INSTANCE>_PASSWORD"
+    },
+    {
+      "name": "viewer",
+      "emailEnv": "<INSTANCE>_VIEWER_EMAIL",
+      "passwordEnv": "<INSTANCE>_PASSWORD"
+    }
+  ],
+  "protected": {
+    "accounts": [
+      "admin",
+      "viewer"
+    ],
+    "notes": "Shared QA accounts: never change their profile, roles, permissions or owned data."
+  },
+  "features": [
+    {
+      "folder": "orders",
+      "instances": [
+        "all"
+      ],
+      "changesData": false
+    }
+  ],
+  "tracker": {
+    "type": "jira",
+    "site": "example.atlassian.net",
+    "cloudId": "<look up with getAccessibleAtlassianResources>",
+    "projectKey": "ACME",
+    "storyIssueType": "Story",
+    "bugIssueType": "Bug",
+    "summaryFormat": "[{Area}] {what broke}",
+    "labels": {
+      "always": [
+        "qa-generated"
+      ],
+      "release": "propose",
+      "never": [
+        "automation",
+        "playwright"
+      ]
+    },
+    "customFields": [
+      {
+        "name": "Raised By",
+        "id": "customfield_00000",
+        "value": "qaName"
+      }
+    ],
+    "links": {
+      "failsAcceptanceCriterion": "Blocks",
+      "related": "Relates"
+    },
+    "statuses": {
+      "inProgress": "QA In Progress",
+      "passed": "QA Passed",
+      "failed": "QA Failed",
+      "retestFailed": null,
+      "neverPropose": [
+        "Done",
+        "Released",
+        "To Do"
+      ]
+    },
+    "closedStatusWords": [
+      "Done",
+      "Closed",
+      "Resolved",
+      "Rejected",
+      "Cancelled",
+      "Duplicate",
+      "Invalid",
+      "Won't Do",
+      "Won't Fix"
+    ]
+  },
+  "modules": {
+    "core": [
+      "framework",
+      "agents",
+      "orchestrator"
+    ],
+    "enabled": [
+      "run-summary",
+      "defect-promotion",
+      "history-check",
+      "data-cleanup",
+      "runner",
+      "traceability",
+      "retest",
+      "tracker-status",
+      "harness-self-tests"
+    ],
+    "disabled": {
+      "gates": "D29: Level 1",
+      "isolation-guard": "D29: Level 1",
+      "instance-lock": "D07: one tester per instance",
+      "regression-report": "D37: Playwright HTML is enough",
+      "regression-defects": "D38: no",
+      "readiness-check": "D32: no",
+      "healer-eval": "D39: not yet"
+    }
+  },
+  "pipeline": {
+    "flows": [
+      "story",
+      "feature",
+      "heal",
+      "retest"
+    ],
+    "level": 1,
+    "runsDir": ".qa-runs",
+    "defaultTracker": "never",
+    "defaultRegression": true,
+    "minConfirmations": 2,
+    "maxBlockingQuestions": 3,
+    "promoteRepeat": 3
+  },
+  "paths": {
+    "seedPublic": "tests/seed.spec.ts",
+    "seedAuth": "tests/seed-auth.spec.ts",
+    "plans": "specs",
+    "qaReports": "qa-reports",
+    "output": "out"
+  }
+}

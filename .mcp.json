@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "playwright-test": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["node_modules/@playwright/test/cli.js", "run-test-mcp-server"]
+    },
+    "atlassian": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v2/mcp?tools=all"
+    }
+  }
+}

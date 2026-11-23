@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "checkJs": false,
+    "types": ["node"],
+    "paths": {
+      "@fixtures": ["./fixtures/index.ts"],
+      "@config/*": ["./config/*"],
+      "@lib/*": ["./lib/*"],
+      "@pages/*": ["./pages/*"],
+      "@components/*": ["./pages/components/*"],
+      "@data/*": ["./data/*"]
+    }
+  },
+  "include": ["config", "lib", "pages", "fixtures", "data", "tests", "playwright.config.ts"]
+}
