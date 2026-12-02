@@ -1,6 +1,7 @@
 import { PageRegistry } from '@lib/PageRegistry';
-import { DashboardPage } from './DashboardPage';
+import { DashboardPage, type SpecialityTile } from './DashboardPage';
 
 PageRegistry.register('DashboardPage', { base: DashboardPage });
 
 export { DashboardPage };
+export type { SpecialityTile };

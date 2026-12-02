@@ -43,6 +43,11 @@
       "folder": "operation-lists",
       "instances": ["qa"],
       "changesData": true
+    },
+    {
+      "folder": "waiting-list",
+      "instances": ["all"],
+      "changesData": false
     }
   ],
   "tracker": {
